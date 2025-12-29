@@ -1,0 +1,8 @@
+---
+- name: this is simple playbook
+  hosts: all
+
+  tasks:
+    - name: display a message
+      debug:
+        msg: Hi I am from Maahi's github account
